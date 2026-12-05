@@ -48,13 +48,13 @@ El código está organizado siguiendo principios de separación de responsabilid
 
 ###  Productos e Inventario
 <p align="center">
-  <img width="14%"  alt="Productos" src="https://github.com/user-attachments/assets/417983fa-fcab-463b-9f8f-64a5233543fa" />
-  <img width="14%"  alt="ProductosBuscar" src="https://github.com/user-attachments/assets/d1185b07-ee4b-4f5d-8a54-b8fecdcf931f" />
-  <img width="14%"  alt="DetalleProducto" src="https://github.com/user-attachments/assets/80b5301f-bc59-4567-9c81-5078dd6f4a0f" />
-  <img width="14%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
-  <img width="14%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
-  <img width="14%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
-  <img width="14%" alt="EliminarProductp" src="https://github.com/user-attachments/assets/edceeb54-5e0e-4b5d-8915-32000fd90e8d" />
+  <img width="13%"  alt="Productos" src="https://github.com/user-attachments/assets/417983fa-fcab-463b-9f8f-64a5233543fa" />
+  <img width="13%"  alt="ProductosBuscar" src="https://github.com/user-attachments/assets/d1185b07-ee4b-4f5d-8a54-b8fecdcf931f" />
+  <img width="13%"  alt="DetalleProducto" src="https://github.com/user-attachments/assets/80b5301f-bc59-4567-9c81-5078dd6f4a0f" />
+  <img width="13%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
+  <img width="13%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
+  <img width="13%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
+  <img width="13%" alt="EliminarProductp" src="https://github.com/user-attachments/assets/edceeb54-5e0e-4b5d-8915-32000fd90e8d" />
 
 </p>
 
