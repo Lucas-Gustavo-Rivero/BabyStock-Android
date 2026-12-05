@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Room-Database-34A853?style=for-the-badge&logo=sqlite" alt="Room" />
   <img src="https://img.shields.io/badge/Koin-DI-FF7800?style=for-the-badge" alt="Koin" />
   <img src="https://img.shields.io/badge/Architecture-MVVM-00C4B6?style=for-the-badge" alt="MVVM" />
-</p><img width="540" height="1204" alt="Productos" src="https://github.com/user-attachments/assets/51a7e80e-4c9e-4d42-87ed-b6eb688646ff" />
+</p>
 
 
 ##  Sobre el Proyecto
@@ -48,12 +48,12 @@ El código está organizado siguiendo principios de separación de responsabilid
 
 ###  Productos e Inventario
 <p align="center">
-  <img width="19%"  alt="Productos" src="https://github.com/user-attachments/assets/417983fa-fcab-463b-9f8f-64a5233543fa" />
-  <img width="19%"  alt="ProductosBuscar" src="https://github.com/user-attachments/assets/d1185b07-ee4b-4f5d-8a54-b8fecdcf931f" />
-  <img width="19%"  alt="DetalleProducto" src="https://github.com/user-attachments/assets/80b5301f-bc59-4567-9c81-5078dd6f4a0f" />
-  <img width="19%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
-  <img width="19%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
-  <img width="19%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
+  <img width="10%"  alt="Productos" src="https://github.com/user-attachments/assets/417983fa-fcab-463b-9f8f-64a5233543fa" />
+  <img width="10%"  alt="ProductosBuscar" src="https://github.com/user-attachments/assets/d1185b07-ee4b-4f5d-8a54-b8fecdcf931f" />
+  <img width="10%"  alt="DetalleProducto" src="https://github.com/user-attachments/assets/80b5301f-bc59-4567-9c81-5078dd6f4a0f" />
+  <img width="10%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
+  <img width="10%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
+  <img width="10%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
 </p>
 
 ###  Categorías y Organización
