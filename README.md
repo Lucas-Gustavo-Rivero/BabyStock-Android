@@ -1,4 +1,4 @@
-# BabyStock - Android Inventory Management App
+<img width="540" height="1204" alt="ProductosBuscar" src="https://github.com/user-attachments/assets/abbb45de-914b-41c9-b507-fb161cd3ddf9" /># BabyStock - Android Inventory Management App
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-100%25-B125EA?style=for-the-badge&logo=kotlin" alt="Kotlin" />
@@ -6,12 +6,8 @@
   <img src="https://img.shields.io/badge/Room-Database-34A853?style=for-the-badge&logo=sqlite" alt="Room" />
   <img src="https://img.shields.io/badge/Koin-DI-FF7800?style=for-the-badge" alt="Koin" />
   <img src="https://img.shields.io/badge/Architecture-MVVM-00C4B6?style=for-the-badge" alt="MVVM" />
-</p>
+</p><img width="540" height="1204" alt="Productos" src="https://github.com/user-attachments/assets/51a7e80e-4c9e-4d42-87ed-b6eb688646ff" />
 
-<!-- Acá podés poner una imagen ancha horizontal que sea la "portada" de tu proyecto, o dejar solo las capturas de abajo -->
-<p align="center">
-  <img src="[URL_IMAGEN_DE_PORTADA_O_CAPTURA_PRINCIPAL]" width="100%" alt="BabyStock Cover" />
-</p>
 
 ##  Sobre el Proyecto
 
@@ -53,10 +49,14 @@ El código está organizado siguiendo principios de separación de responsabilid
 
 ###  Productos e Inventario
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/b248a39f-a2e6-42bc-9d7e-7cbf9b14f6b1" width="24%" alt="Lista de Productos" />
-  <img src="https://github.com/user-attachments/assets/d193d56a-1d54-4a4b-871d-55e10cb233d3" width="24%" alt="Búsqueda de Productos" />
-  <img src="https://github.com/user-attachments/assets/c5f3e4e9-11c5-4b1f-bc87-ce5733f1ab1f" width="24%" alt="Detalle de Producto" />
-  <img src="https://github.com/user-attachments/assets/5c338bd7-7f8e-496a-b286-63e8a4a58b68" width="24%" alt="Edición de Producto" />
+  <img src="![Uploading Productos.jpeg…]()
+" width="24%" alt="Lista de Productos" />
+  <img src="[![Uploading ProductosBuscar.jpeg…]()
+]" width="24%" alt="Búsqueda de Productos" />
+  <img src="[![Uploading DetalleProducto.jpeg…]()
+]" width="24%" alt="Detalle de Producto" />
+  <img src="[![Uploading EditarProducto.jpeg…]()
+]" width="24%" alt="Edición de Producto" />
 </p>
 
 ###  Categorías y Organización
