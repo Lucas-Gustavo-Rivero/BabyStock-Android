@@ -54,22 +54,20 @@ El código está organizado siguiendo principios de separación de responsabilid
   <img width="15%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
   <img width="15%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
   <img width="15%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
+  <img width="15%" alt="EliminarProductp" src="https://github.com/user-attachments/assets/edceeb54-5e0e-4b5d-8915-32000fd90e8d" />
+
 </p>
 
 ###  Categorías y Organización
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0b9d52eb-de09-4df1-863a-23d9426f076c" width="24%" alt="Lista de Categorías" />
-  <img src="https://github.com/user-attachments/assets/68170e97-ec4b-4b2a-874e-536bc9c5123d" width="24%" alt="Detalle de Categoría (Higiene)" />
-  <img src="https://github.com/user-attachments/assets/107127e2-474c-473d-8ddf-537446bb354c" width="24%" alt="Detalle de Categoría (Pañales)" />
-  <img src="https://github.com/user-attachments/assets/26f06a9d-b4f0-410a-8bf8-23c8a9f606e1" width="24%" alt="Alerta de Eliminación" />
-</p>
-
-###  Formularios y Creación
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/f764a7cd-fecb-4395-8854-bc7f83b6f2ef" width="24%" alt="Crear Producto" />
-  <img src="https://github.com/user-attachments/assets/3855ffbc-8c3b-4835-be02-e2eb8decf6fc" width="24%" alt="Crear Categoría (Vacío)" />
-  <img src="https://github.com/user-attachments/assets/95ed7c15-fc2c-4b5b-8664-5390772f778d" width="24%" alt="Crear Categoría (Lleno)" />
-  <img src="https://github.com/user-attachments/assets/032997d9-482a-4363-8f0a-6e5cd9630c72" width="24%" alt="Modificar Categoría" />
+  <img width="10%" alt="Categorias" src="https://github.com/user-attachments/assets/7c13e848-b8c2-4360-a65f-fbd76603f3be" />
+  <img width="10%" alt="DetalleCategoria" src="https://github.com/user-attachments/assets/c2895fdf-efb2-484c-9566-3e0a86e172b1" />
+  <img width="10%" alt="DetalleCategoria2" src="https://github.com/user-attachments/assets/a33efbef-e6c4-45ff-98a1-a5fd993cbe75" />
+  <img width="10%" alt="CrearCategoria" src="https://github.com/user-attachments/assets/05cfc1da-884b-44b4-8297-db0f276f0cb1" />
+  <img width="10%" alt="CrearCategoria2" src="https://github.com/user-attachments/assets/daa3e66a-1e13-42a0-9f87-7f3fa5fbbdec" />
+  <img width="10%" alt="CrearCategoria3" src="https://github.com/user-attachments/assets/51078d99-de4a-4b06-9824-75493a8fabb7" />
+  <img width="10%" alt="EditarCategoria" src="https://github.com/user-attachments/assets/625fa046-9775-4889-ac94-7a081d1a666c" />
+  <img width="10%" alt="EditarCategoria2" src="https://github.com/user-attachments/assets/ee12c042-96a1-49dc-b2ba-380c2783412a" />
 </p>
 
 ##  Cómo ejecutar el proyecto
