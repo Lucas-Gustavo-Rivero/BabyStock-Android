@@ -1,4 +1,3 @@
-<img width="540" height="1204" alt="ProductosBuscar" src="https://github.com/user-attachments/assets/abbb45de-914b-41c9-b507-fb161cd3ddf9" /># BabyStock - Android Inventory Management App
 
 <p align="center">
   <img src="https://img.shields.io/badge/Kotlin-100%25-B125EA?style=for-the-badge&logo=kotlin" alt="Kotlin" />
@@ -49,14 +48,12 @@ El código está organizado siguiendo principios de separación de responsabilid
 
 ###  Productos e Inventario
 <p align="center">
-  <img src="![Uploading Productos.jpeg…]()
-" width="24%" alt="Lista de Productos" />
-  <img src="[![Uploading ProductosBuscar.jpeg…]()
-]" width="24%" alt="Búsqueda de Productos" />
-  <img src="[![Uploading DetalleProducto.jpeg…]()
-]" width="24%" alt="Detalle de Producto" />
-  <img src="[![Uploading EditarProducto.jpeg…]()
-]" width="24%" alt="Edición de Producto" />
+  <img width="19%"  alt="Productos" src="https://github.com/user-attachments/assets/417983fa-fcab-463b-9f8f-64a5233543fa" />
+  <img width="19%"  alt="ProductosBuscar" src="https://github.com/user-attachments/assets/d1185b07-ee4b-4f5d-8a54-b8fecdcf931f" />
+  <img width="19%"  alt="DetalleProducto" src="https://github.com/user-attachments/assets/80b5301f-bc59-4567-9c81-5078dd6f4a0f" />
+  <img width="19%"  alt="DetalleProducto2" src="https://github.com/user-attachments/assets/165dca46-3c33-46af-a28c-5d2d6638703e" />
+  <img width="19%"  alt="EditarProducto" src="https://github.com/user-attachments/assets/5d41ff3a-8b94-4802-9b98-b8dceaf5da36" />
+  <img width="19%"  alt="EditarProducto2" src="https://github.com/user-attachments/assets/44fd35c9-d6fe-4c2b-862e-6f3bbacb93f2" />
 </p>
 
 ###  Categorías y Organización
